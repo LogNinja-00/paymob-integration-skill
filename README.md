@@ -46,7 +46,7 @@ Just copy the entire contents of `skills/paymob-integration/SKILL.md` into your 
 
 Or clone this repository and point your AI tool to the skill file:
 ```bash
-git clone https://github.com/kiro/paymob-integration-skill.git
+git clone https://github.com/LogNinja-00/paymob-integration-skill.git
 # Then configure your AI tool to load skills/paymob-integration/SKILL.md
 ```
 

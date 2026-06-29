@@ -3,7 +3,7 @@ name: paymob-integration
 description: Paymob payment gateway with Intention API, HMAC, and testing.
 version: 0.1.0
 author: Kiro
-repository: https://github.com/kiro/paymob-integration-skill
+repository: https://github.com/LogNinja-00/paymob-integration-skill
 license: MIT
 tags: [Paymob, Payment, Gateway, Ecommerce, Egypt, KSA, UAE, Oman]
 ---
