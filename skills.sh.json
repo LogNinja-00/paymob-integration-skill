@@ -1,0 +1,16 @@
+{
+  "name": "paymob-integration",
+  "display_name": "Paymob Payment Gateway Integration",
+  "version": "0.1.0",
+  "description": "Expert-level Paymob payment gateway integration skill. Covers Intention API, Unified Checkout, Pixel SDK, HMAC webhook validation (all 3 types), subscriptions, saved cards (CIT/MIT), refund/void/capture, transaction inquiry, Quick Links, auth/capture, split payments, and convenience fees. Works across Egypt, KSA, UAE, and Oman. Supports Node.js, Python, PHP, .NET, Ruby, Java, Flutter, React Native.",
+  "author": "Kiro",
+  "license": "MIT",
+  "repository": "https://github.com/kiro/paymob-integration-skill",
+  "homepage": "https://github.com/kiro/paymob-integration-skill",
+  "tags": ["paymob", "payment-gateway", "ecommerce", "egypt", "ksa", "uae", "oman", "subscriptions", "hmac", "api-integration"],
+  "categories": ["software-development", "ecommerce", "fintech", "payments"],
+  "platform_support": ["claude-code", "claude-desktop", "chatgpt", "gemini", "cursor", "windsurf", "custom-instructions"],
+  "skill_path": "skills/paymob-integration/SKILL.md",
+  "readme": "README.md",
+  "languages": ["nodejs", "python", "php", "dotnet", "ruby", "java", "flutter", "react-native"]
+}
